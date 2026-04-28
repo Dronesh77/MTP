@@ -16,6 +16,8 @@ from service_network_analysis import (
     load_and_prepare_data,
 )
 from traffic_aware_hub_optimization import (
+import utils.transport
+import utils.session
     INPUT_FILE,
     OUTPUT_DIR as HEURISTIC_OUTPUT_DIR,
     OptimizationConfig,
